@@ -13,17 +13,17 @@ Build, scaffold, and extend MCP-based AI Apps with `@v-miniapp/cli` and `@v-mini
 
 ## Installation
 
-### Option 1: Using add-skill CLI (Recommended)
+### Option 1: Using skills CLI (Recommended)
 
 ```bash
 # Install to current project
-npx add-skill <org>/ai-app-skills
+npx skills add https://github.com/v-open-platform/ai-app-skills
 
 # Install globally
-npx add-skill <org>/ai-app-skills -g
+npx skills add https://github.com/v-open-platform/ai-app-skills -g
 
 # Install for specific agent
-npx add-skill <org>/ai-app-skills -a claude-code
+npx skills add https://github.com/v-open-platform/ai-app-skills -a claude-code
 ```
 
 ### Option 2: Manual Installation
